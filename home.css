@@ -1,0 +1,233 @@
+/* header */
+header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 30px 100px;
+    display: flex;
+    justify-content: flex-start;
+    z-index: 100;
+}
+
+.logo{
+    font-size: 2em;
+    color: whitesmoke;
+    pointer-events: none;
+    margin-right: 270px;
+}
+
+.navbar{
+    background: rgb(226, 140, 70);
+}
+
+/* slide */
+*{
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin: 0;
+    background-color: whitesmoke;
+}
+
+.containerSlide{
+    background-color: whitesmoke;
+    padding: 20px 0 0 20px;
+}
+
+.content-slide{
+    max-width: 1000px;
+    position: relative;
+    margin: auto;
+}
+
+.imgslide{
+    display: block;
+    transition: opacity 0.5s ease;
+}
+
+img{
+    vertical-align: middle;
+    width: 100%;
+    height: 400px;
+}
+
+.prev, .next{
+    cursor: pointer;
+    position: absolute;
+    top: 40%;
+    width: auto;
+    padding: 16px;
+    margin-top: -22px;
+    color: rgb(255,254,224);
+    font-weight: bold;
+    font-size: 18px;
+    transition: 0.6s ease;
+    border-radius: 0 3px 3px 0;
+    user-select:none;
+    background-color: rgba(0,0,0,0.8);
+}
+
+.next{
+    right: 0;
+    border-radius: 3px 0 0 3px;
+}
+
+.prev:hover, .next:hover{
+    background-color: rgba(255,255,255,0.8);
+    color: rgb(0,0,0);
+}
+
+.text{
+    color: #fafafa;
+    font-size: 15px;
+    padding: 8px 12px;
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    text-align: center;
+}
+
+.content-slide .numberslide{
+    color: #ffffff;
+    font-size: 12px;
+    padding: 8px 12px;
+    position: absolute;
+    top: 0;
+}
+
+/*responsive*/
+@media screen and (max-width: 800px){
+    .content-slide{
+        padding: 8px 50px 12px 50px;
+    }
+
+    .next{
+        right:50px;
+        border-radius: 3px 0 0 3px;
+    }
+}
+
+.fade {
+    -webkit-animation-name: fade;
+    -webkit-animation-duration: 0.5s;
+    animation-name: fade;
+    animation-duration: 5s;
+}
+
+@-webkit-keyframes fade {
+    from {opacity: 1;} 
+    to {opacity: 1;}
+}
+
+@keyframes fade{
+    from {opacity: 1;} 
+    to {opacity: 1;}
+}
+
+.containerSlide .page{
+    text-align: center;
+    padding-top: 20px;
+}
+
+.page .dot{
+    cursor: pointer;
+    height: 15px;
+    width: 15px;
+    margin: 0 2px;
+    background-color: #bbb;
+    display: inline-block;
+    transition: background-color 0.6s ease;
+    border-radius: 50%;
+}
+
+.page .active, .page .dot:hover{
+    background-color: #ce0000;
+}
+
+/* card */
+.card {
+    width: 18rem;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.card img {
+    height: 400px; /* Adjust the height of the images as needed */
+}
+
+.card-body {
+    text-align: center;
+}
+  
+
+/* footer */
+
+.brand-container{
+    margin: auto;
+    text-align: center;
+}
+
+.footer{
+    background: rgb(223, 132, 58);
+}
+
+.footer .box-container{
+    display:flex;
+    flex-wrap: wrap;
+    gap: 1.5 rem;
+}
+
+.footer a{
+    text-decoration: none;
+    color: white;
+}
+
+.footer a:hover {
+    color: black;
+}
+
+.footer .box-container .box{
+    flex: 1 1 300px;
+    padding: 20px;
+    color: whitesmoke;
+    text-align: justify;
+}
+
+/* .footer .box-container .box h3{
+    color: whitesmoke;
+    padding: 20px;
+    font-size: 2.5rem;
+}
+
+.footer .box-container .box a{
+    display: block;
+    color: whitesmoke;
+    padding: 20px;
+    font-size: 2.5rem;
+}
+
+.footer .box-container .box a:hover{
+    color: var(--orange)
+} */
+
+.footer .credit{
+    text-align: center;
+    color: whitesmoke;
+    padding: 20px;
+    margin-top: auto;
+    font-weight: normal;
+    font-size: 10px;
+    border-top: .1rem solid whitesmoke;
+}
+
+.footer .credit span{
+    color:var(--orange);
+}
+
+a{
+    text-decoration: none;
+    color: black;
+}

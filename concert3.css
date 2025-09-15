@@ -1,0 +1,34 @@
+.navbar{
+    background: rgb(226, 140, 70);
+}
+
+.heading{
+    text-align: center;
+    padding: 2.5rem 0;
+}
+
+.book{
+    font-size: 1.5rem;
+    background : rgba(255, 165, 0, .2);
+    border-radius: .5rem;
+    padding: .2rem 1rem;
+}
+
+.book-text{
+    font-size: 3.5rem;
+    background : rgba(255, 165, 0, .2);
+    border-radius: .5rem;
+    padding: .2rem 1rem;
+}
+
+/*responsive*/
+@media screen and (max-width: 800px){
+    .content-slide{
+        padding: 8px 50px 12px 50px;
+    }
+
+    .next{
+        right:50px;
+        border-radius: 3px 0 0 3px;
+    }
+}

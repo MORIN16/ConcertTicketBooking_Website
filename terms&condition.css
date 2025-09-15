@@ -1,0 +1,117 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    background: whitesmoke;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+header{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 30px 100px;
+    display: flex;
+    justify-content: flex-start;
+    /* align-items: center; */
+    z-index: 100;
+}
+
+.logo{
+    font-size: 2em;
+    color: rgb(124, 180, 243);
+    pointer-events: none;
+    margin-right: 270px;
+}
+
+.navbar{
+    background: rgb(226, 140, 70);
+}
+
+.navigation a{
+    text-decoration: none;
+    color: aliceblue;
+    padding: 6px 15px;
+    border-radius: 20px;
+    margin: 0 10px;
+    font-weight: 600;
+}
+
+.navigation a:hover, .navigation a.active{
+    background: rgb(236, 221, 154);
+    color: black;
+}
+
+.sec{
+    position: relative;
+    background:rgb(236, 214, 205);
+    padding: 100px;
+    width: 100vw;
+}
+
+.sec h3{
+    font-size: 2em;
+    color: aliceblue;   
+    margin-bottom: 10px;
+}
+
+.sec p{
+    font-size: 1em;
+    color: black;
+    font-size: 300;
+}
+
+/* footer */
+
+.brand-container{
+    margin: auto;
+    text-align: center;
+}
+
+.footer{
+    background: rgb(223, 132, 58);
+}
+
+.footer .box-container{
+    display:flex;
+    flex-wrap: wrap;
+    gap: 1.5 rem;
+}
+
+.footer a{
+    text-decoration: none;
+    color: white;
+}
+
+.footer a:hover {
+    color: black;
+}
+
+.footer .box-container .box{
+    flex: 1 1 300px;
+    padding: 20px;
+    color: whitesmoke;
+    text-align: justify;
+}
+
+.footer .credit{
+    text-align: center;
+    color: whitesmoke;
+    padding: 20px;
+    margin-top: auto;
+    font-weight: normal;
+    font-size: 10px;
+    border-top: .1rem solid whitesmoke;
+}
+
+.footer .credit span{
+    color:var(--orange);
+}
